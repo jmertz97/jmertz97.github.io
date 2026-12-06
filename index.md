@@ -5,7 +5,7 @@ nav_order: 1
 
 # **Introduction**
 
-Hello! My name is Joshua Mertz. I began my Computer Science education in 2018 at University of North Carolina Wilmington (UNCW), and continued it from 2025 onwards at Southern New Hampshire University (SNHU). I am on track to complete my Bachelor's in Computer Science by the end of 2026.
+Hello! My name is Joshua Mertz. I began my Computer Science education in 2018 at University of North Carolina Wilmington (UNCW), continued from 2025 onward at Southern New Hampshire University (SNHU), and completed my Bachelor's in Computer Science in November 2026.
 This GitHub Pages site hosts and presents my ePortfolio, initially drafted for the CS-499 Capstone course.
 
 - [My GitHub](https://github.com/jmertz97)
